@@ -1,53 +1,125 @@
 # Financial Analysis Portfolio
 
-Welcome to my **Financial Analysis Portfolio**. This repository showcases my practical work in financial statement analysis, corporate finance, valuation, and data-driven financial modeling as I prepare for a career as a **Financial Analyst** or **Corporate Finance Analyst**.
+Welcome to my **Financial Analysis Portfolio**.
+
+This repository documents my practical development in financial statement analysis, corporate finance, financial modeling, and business valuation. My career objective is to develop into a **Financial Analyst / Corporate Finance Analyst**.
+
+I focus on applying financial concepts to real companies through structured analysis, Excel modeling, Python automation, and professional reporting.
 
 ---
 
-## Main Objectives & Areas of Focus
+## Career Focus & Core Competencies
 
-- **Accounting & Financial Statements:** Standardizing and interpreting Income Statements, Balance Sheets, and Cash Flow Statements.
-- **Corporate Finance & Valuation:** Evaluating profitability, liquidity, leverage, capital structure, and intrinsic value.
-- **Financial Modeling & Automation:** Combining structured Excel models with Python scripts to clean data, automate calculations, and build visual reports.
-- **Version Control & Documentation:** Maintaining clean, reproducible workflows using Git and GitHub.
+- **Financial Statement Analysis:** Income Statement, Balance Sheet, Cash Flow Statement, common-size analysis, and trend analysis.
+- **Financial Ratio Analysis:** Profitability, liquidity, efficiency, leverage, and DuPont analysis.
+- **Corporate Finance:** Capital structure, cost of capital, investment decisions, and financial performance evaluation.
+- **Financial Modeling:** Integrated financial forecasting, DCF valuation, and sensitivity analysis.
+- **Data Analysis:** Excel, Python, financial data processing, and visualization.
+- **Documentation & Version Control:** Git, GitHub, and reproducible project workflows.
 
 ---
 
-## Initial Company Analyzed
+## Initial Company Coverage
 
-- **Company:** PetroVietnam Gas Joint Stock Corporation (**PV GAS**)
-- **Ticker:** `GAS` (HOSE — Ho Chi Minh Stock Exchange, Vietnam)
-- **Sector:** Oil, Gas & Energy Infrastructure
+| Item | Information |
+|---|---|
+| Company | PetroVietnam Gas Joint Stock Corporation (PV GAS) |
+| Ticker | GAS |
+| Exchange | HOSE — Ho Chi Minh Stock Exchange |
+| Sector | Oil, Gas & Energy Infrastructure |
+| Country | Vietnam |
+
+PV GAS is the initial company selected for practical financial analysis and valuation projects.
 
 ---
 
 ## Portfolio Projects
 
-1. **`01-financial-statement-analysis/` — Financial Statement Analysis**
-   - Historical analysis and standardization of PV GAS's Income Statement, Balance Sheet, and Cash Flow Statement, including common-size and trend analysis.
+### 01. Financial Statement Analysis
+**Folder:** `01-financial-statement-analysis/`
 
-2. **`02-financial-ratio-analysis/` — Financial Ratio Analysis**
-   - Comprehensive evaluation of profitability, liquidity, efficiency, and leverage ratios, plus DuPont ROE decomposition.
+- Collect and standardize historical financial statements.
+- Analyze revenue, expenses, assets, liabilities, and cash flows.
+- Perform horizontal and vertical analysis.
+- Evaluate historical financial performance.
 
-3. **`03-financial-forecasting/` — Financial Forecasting**
-   - Multi-year 3-statement financial projections based on historical drivers, revenue growth assumptions, and working capital schedules.
+**Status:** Planned
 
-4. **`04-dcf-valuation/` — DCF Valuation**
-   - Intrinsic valuation of PV GAS using Discounted Cash Flow (DCF) modeling, WACC estimation, terminal value calculation, and sensitivity analysis.
+### 02. Financial Ratio Analysis
+**Folder:** `02-financial-ratio-analysis/`
 
-5. **`05-equity-research/` — Equity Research**
-   - Institutional-style equity research report synthesizing financial performance, industry outlook, valuation, and investment thesis.
+- Calculate profitability, liquidity, efficiency, and leverage ratios.
+- Analyze ROE and ROA.
+- Perform DuPont decomposition.
+- Evaluate financial strengths and weaknesses.
 
-6. **`06-financial-dashboard/` — Financial Dashboard**
-   - Interactive dashboard summarizing key financial metrics, ratios, and valuation outputs for quick executive decision-making.
+**Status:** Planned
+
+### 03. Financial Forecasting
+**Folder:** `03-financial-forecasting/`
+
+- Develop revenue and expense forecasts.
+- Build working capital schedules.
+- Prepare projected three-statement financial models.
+- Identify key financial assumptions and business drivers.
+
+**Status:** Planned
+
+### 04. DCF Valuation
+**Folder:** `04-dcf-valuation/`
+
+- Estimate Free Cash Flow to the Firm (FCFF).
+- Calculate Weighted Average Cost of Capital (WACC).
+- Estimate terminal value.
+- Conduct sensitivity and scenario analysis.
+- Estimate the intrinsic value of PV GAS.
+
+**Status:** Planned
+
+### 05. Equity Research
+**Folder:** `05-equity-research/`
+
+- Analyze company performance and industry outlook.
+- Evaluate competitive position and business risks.
+- Integrate financial analysis and valuation.
+- Prepare an equity research report.
+
+**Status:** Planned
+
+### 06. Financial Dashboard
+**Folder:** `06-financial-dashboard/`
+
+- Develop an interactive financial dashboard.
+- Visualize key financial metrics and ratios.
+- Present historical performance and valuation outputs.
+- Support financial monitoring and decision-making.
+
+**Status:** Planned
 
 ---
 
 ## Tools & Technologies
 
-- **Microsoft Excel:** 3-statement financial modeling, ratio analysis, DCF, and sensitivity tables.
-- **Python:** Data cleaning, financial ratio automation, forecasting support, and visualization.
-- **Git & GitHub:** Version control, project organization, and portfolio presentation.
+| Tool | Application |
+|---|---|
+| Microsoft Excel | Financial modeling, forecasting, valuation, and sensitivity analysis |
+| Python | Data cleaning, financial calculations, automation, and visualization |
+| Git | Version control |
+| GitHub | Project documentation and portfolio management |
+
+---
+
+## Data Sources & References
+
+Financial analysis will primarily use:
+
+- Company annual reports.
+- Audited financial statements.
+- HOSE market disclosures.
+- Official company publications.
+- Relevant industry and macroeconomic data.
+
+Original and processed datasets will be organized separately to maintain transparency and reproducibility.
 
 ---
 
@@ -58,8 +130,6 @@ financial-analysis-portfolio/
 ├── README.md
 ├── .gitignore
 ├── Data/
-│   ├── raw/
-│   └── processed/
 ├── Resources/
 ├── 01-financial-statement-analysis/
 ├── 02-financial-ratio-analysis/
@@ -69,9 +139,26 @@ financial-analysis-portfolio/
 └── 06-financial-dashboard/
 ```
 
-Each project folder (`01` through `06`) contains:
-- `data/raw/` — Original, untouched source filings and datasets
-- `data/processed/` — Cleaned, standardized datasets
-- `excel/` — Excel financial models (`.xlsx`)
-- `python/` — Python scripts (`.py`) and notebooks (`.ipynb`)
-- `reports/` — Final PDF reports and executive summaries
+Each project folder contains dedicated directories for:
+
+- `data/raw/` — Original source data.
+- `data/processed/` — Cleaned and standardized data.
+- `excel/` — Financial models and calculations.
+- `python/` — Scripts and notebooks.
+- `reports/` — Reports and analytical documentation.
+
+---
+
+## Project Development Approach
+
+Each project follows a structured workflow:
+
+1. Data collection and validation.
+2. Data cleaning and standardization.
+3. Financial analysis and modeling.
+4. Interpretation of results.
+5. Documentation and reporting.
+
+---
+
+*This portfolio is continuously developed as part of my professional learning journey in finance and financial analysis.*
